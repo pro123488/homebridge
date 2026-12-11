@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="HomeBridge">
+  <rect width="48" height="48" rx="13" fill="#ff7ddd"/>
+  <path d="M9 21 24 9l15 12" fill="none" stroke="#1a0828" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 25v17M30 25v17M18 33.5h12" fill="none" stroke="#1a0828" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
